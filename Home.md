@@ -14,6 +14,9 @@
 * [Site Sublime](https://www.sublimetext.com/)
 * [Curso corto GIT](https://try.github.io/levels/1/challenges/1)
 * [Site Visual Studio Code](https://code.visualstudio.com/)
+## Links/Recursos
+* [Validar compatibilidad con html] https://caniuse.com/
+* [Realizar test al browser para compatibilidad] https://html5test.com/
 ## CSS/UX
 ## Javascript
 ### TypeScript
